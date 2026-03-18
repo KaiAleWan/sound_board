@@ -1,0 +1,50 @@
+<!-- frontend/src/index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Soundboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Field to select a specific sound category -->
+  <div class="filter-container">
+    <label for="category-filter">Filter by Category:</label>
+    <select id="category-filter" class="category-filter">
+      <option value="none">All Categories</option>
+      <!-- Categories will be populated by JavaScript -->
+    </select>
+  </div>
+  <div class="soundboard-container">
+    <div id="soundboard-grid" class="soundboard-grid"></div>
+  </div>
+  <!-- Edit Sound Modal -->
+  <div id="editSoundModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Edit Sound Tile</h2>
+      <form id="editSoundForm">
+        <div class="form-group">
+          <label for="soundCategory">Sound Category:</label>
+          <input type="text" id="soundCategory" class="form-input">
+        </div>        
+        <div class="form-group">
+          <label for="soundName">Sound Name:</label>
+          <input type="text" id="soundName" class="form-input" required>
+        </div>
+        <div class="form-group">
+          <label>Select Image:</label>
+          <div class="image-options">
+            <!-- Image options will be populated by JavaScript -->
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="cancel-btn">Cancel</button>
+          <button type="submit" class="save-btn">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[package]
+name = "backend"
+version = "0.1.0"
+description = "The backend database logic for the sound_board project"
+edition = "2024"
+
+[dependencies]
+rusqlite = { version = "0.38.0", features = ["bundled"] }
+serde = {version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serial_test = "3.3.1"

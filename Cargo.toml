@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"  # Use the modern dependency resolver
+members = [
+    "backend",
+    "frontend/src-tauri",  # Tauri backend is in frontend/src-tauri
+]
