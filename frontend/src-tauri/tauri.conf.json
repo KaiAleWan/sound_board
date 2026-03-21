@@ -29,10 +29,10 @@
       "icons/256x256.png",
       "icons/icon.ico"
     ],
-    "resources" : [
-      "../src/assets/sounds",
-      "../src/assets/images",
-      "../src/assets/db/sound_definitions.db"
-    ]
+    "resources" : {
+      "../src/assets/sounds" : "resources/sounds",
+      "../src/assets/images" : "resources/images",
+      "../src/assets/db/sound_definitions.db" : "resources/db/sound_definitions.db"
+    }
   }
 }
